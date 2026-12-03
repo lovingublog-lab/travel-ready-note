@@ -3,13 +3,9 @@ on:
   push:
     branches: [main]
     paths-ignore:
-      - 'public/images/**'
       - 'BLOG_FLEET.md'
       - 'EDITORIAL_GUIDE.md'
-      - '.github/workflows/live-smoke-published-20261012.yml'
   workflow_dispatch:
-  schedule:
-    - cron: '30 2,14 * * *'
 permissions:
   contents: read
   pages: write

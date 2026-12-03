@@ -7,15 +7,15 @@ const posts = (await getCollection('blog', ({data}) => !data.draft && data.pubDa
   .sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
 const base = import.meta.env.BASE_URL;
 ---
-<BaseLayout title="검색" description="여행준비노트의 글을 제목, 설명, 태그와 카테고리로 검색합니다." indexable={false}>
+<BaseLayout title="검색" description="여행앱노트의 글을 제목, 설명, 태그와 카테고리로 검색합니다." indexable={false}>
   <section class="search-page">
     <div class="container search-shell">
       <div class="eyebrow">Search</div>
       <h1>글 검색</h1>
-      <p class="search-intro">제목, 설명, 카테고리 또는 태그를 입력하세요.</p>
+      <p class="search-intro">앱 이름, 기능, 카테고리 또는 태그를 입력하세요.</p>
       <label class="search-box">
         <span class="sr-only">검색어</span>
-        <input id="postSearch" type="search" inputmode="search" placeholder="예: 호텔 예약, 여행 동선, 수하물, eSIM" autocomplete="off" />
+        <input id="postSearch" type="search" inputmode="search" placeholder="예: 클립노리, 오프라인 재생, 자막" autocomplete="off" />
       </label>
       <p id="searchCount" class="search-count">전체 {posts.length}개의 글</p>
 
@@ -23,7 +23,7 @@ const base = import.meta.env.BASE_URL;
         {posts.map(post => (
           <article
             class="search-item"
-            data-search={[post.data.title,post.data.description,post.data.category,...(post.data.tags || [])].join(' ').toLocaleLowerCase('ko-KR')}
+            data-search={[post.data.appName,post.data.title,post.data.description,post.data.category,...(post.data.tags || [])].join(' ').toLocaleLowerCase('ko-KR')}
           >
             <div class="search-item-meta">{post.data.category}</div>
             <h2><a href={`${base}blog/${post.slug}/`}>{post.data.title}</a></h2>
@@ -31,7 +31,7 @@ const base = import.meta.env.BASE_URL;
           </article>
         ))}
       </div>
-      <p id="searchEmpty" class="search-empty" hidden>검색 결과가 없습니다. 다른 단어로 검색해 보세요.</p>
+      <p id="searchEmpty" class="search-empty" hidden>{posts.length === 0 ? '아직 등록된 앱 소개글이 없습니다. 확인된 앱 활용 안내를 준비하고 있습니다.' : '검색 결과가 없습니다. 다른 앱 이름이나 기능으로 검색해 보세요.'}</p>
     </div>
   </section>
 
