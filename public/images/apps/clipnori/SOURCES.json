@@ -1,0 +1,28 @@
+{
+  "appName": "클립노리 (Clipnori)",
+  "appId": "0001013807",
+  "sourcePage": "https://m.onestore.co.kr/v2/ko-kr/app/0001013807",
+  "sourceCheckedAt": "2026-12-03",
+  "appVersion": "0.4.56",
+  "rights": "앱 개발·판매자인 운영자가 권리를 보유하고 사용을 허락한 원스토어 홍보 이미지. 2026-12-03 확인 기록은 lovingublog-lab/auto-seo-blog/APP_CATALOG.md 참고.",
+  "edits": "없음. 원스토어 제공 파일을 원본 바이트와 비율 그대로 보관. 사이트 화면에서만 비율을 유지해 표시.",
+  "review": "앱 UI와 풍경 예시 화면을 확인했으며 개인 신원·타사 캐릭터가 보이지 않음.",
+  "files": [
+    {
+      "file": "clipnori-store-02.png",
+      "sourceUrl": "https://img.onestore.co.kr/thumbnails/img_sac/0_0_A20_40%2Fdata12%2Fandroid%2F202612%2F03%2FSE202611291111003590072536%2F0001013807%2Fko%2Fimg%2Fpreview%2F0001013807_20261203120129.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "28fe2c719f2f759963ccfaab09c1247f40dbce177594751da0a58267e4960740",
+      "alt": "찾은 영상의 저장 화질을 고르고 MP4 또는 오디오로 저장하는 클립노리 공식 안내 화면"
+    },
+    {
+      "file": "clipnori-store-07.png",
+      "sourceUrl": "https://img.onestore.co.kr/thumbnails/img_sac/0_0_A20_40%2Fdata12%2Fandroid%2F202612%2F03%2FSE202611291111003590072536%2F0001013807%2Fko%2Fimg%2Fpreview%2F0001013807_20261203120152.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "8695a7f56ed0e45d3e56618d69909e921ff250c532e692e9596f9a1fd8a815eb",
+      "alt": "해안 풍경 영상 위에 영어 원문과 한국어 번역 자막을 함께 표시한 클립노리 공식 안내 화면"
+    }
+  ]
+}
