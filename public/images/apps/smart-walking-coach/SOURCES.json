@@ -1,0 +1,42 @@
+{
+  "appName": "스마트 워킹 코치",
+  "storeProductId": "0001014154",
+  "appStoreUrl": "https://m.onestore.co.kr/v2/ko-kr/app/0001014154",
+  "sourceCheckedAt": "2026-12-04",
+  "appVersion": "2.3.4",
+  "rights": {
+    "confirmedAt": "2026-12-04",
+    "basis": "사용자가 이번 글 작성 작업에서 직접 개발·판매하는 앱이며 공식 이미지 사용이 가능하다고 명시적으로 확인함.",
+    "scope": "해당 앱의 원스토어 공식 화면·홍보 이미지를 네 블로그에 사용. 이번 게시에는 무편집 원본만 사용.",
+    "thirdPartyAttribution": "지도 이미지에 포함된 OpenStreetMap 기여자 표시를 원본 그대로 보존.",
+    "exampleData": "홍보 이미지의 수치는 표시 예시이며 실제 사용자 체험이나 성과로 주장하지 않음."
+  },
+  "assets": [
+    {
+      "file": "screenshot-03.png",
+      "sourceUrl": "https://img.onestore.co.kr/thumbnails/img_sac/0_0_A20_40%2Fdata12%2Fandroid%2F202612%2F04%2FSE202611291111003590072536%2F0001014154%2Fko%2Fimg%2Fpreview%2F0001014154_20261204103430.png",
+      "sourcePage": "https://m.onestore.co.kr/v2/ko-kr/app/0001014154",
+      "checkedAt": "2026-12-04",
+      "sha256": "b73d2f1fcdde863f79ec8d167879a9fa973aa08695eb0c8f6156512eaa2c7056",
+      "contentType": "image/png",
+      "width": 720,
+      "height": 1280,
+      "feature": "오프라인 도보 길 안내",
+      "edits": "없음. 공식 원본 PNG 바이트를 그대로 저장.",
+      "visuallyInspected": true
+    },
+    {
+      "file": "screenshot-04.png",
+      "sourceUrl": "https://img.onestore.co.kr/thumbnails/img_sac/0_0_A20_40%2Fdata12%2Fandroid%2F202612%2F04%2FSE202611291111003590072536%2F0001014154%2Fko%2Fimg%2Fpreview%2F0001014154_20261204103434.png",
+      "sourcePage": "https://m.onestore.co.kr/v2/ko-kr/app/0001014154",
+      "checkedAt": "2026-12-04",
+      "sha256": "6ab9612500732de89bdfe11374996944bcebfb34f6d15d6a1707ddb641b3e0eb",
+      "contentType": "image/png",
+      "width": 720,
+      "height": 1280,
+      "feature": "맞춤 산책: 시간·거리·복귀 시각",
+      "edits": "없음. 공식 원본 PNG 바이트를 그대로 저장.",
+      "visuallyInspected": true
+    }
+  ]
+}
